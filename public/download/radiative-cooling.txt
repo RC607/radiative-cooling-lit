@@ -1,4 +1,12 @@
+Liu Y, Wang J, Guo X, 等. Integrating photovoltaic–thermal system for agricultural greenhouse thermal management: Theoretical modeling, multi-layer cost control, and sensitivity-aware investment analysis[J]. Case Studies in Thermal Engineering, 2026, 88: 108734. DOI: 10.1016/j.csite.2026.108734.
+
+Joo B S, Park H, Kim D, 等. Thermally Anisotropic Cooling Wood With Long‐Term Environmental Durability[J]. Small Structures, 2026, 7(12): e70677. DOI: 10.1002/sstr.70677.
+
 Yang Y, Tan R, Hu Q, 等. Ice Plant-Inspired Hierarchical Nanofibrous Film for Outdoor-Stable Passive Radiative Cooling[J]. ACS Applied Materials & Interfaces, 2026. DOI: 10.1021/acsami.6c19440.
+
+Yuan S, Zheng W, Xu H, 等. Passive Thermo‐Hygro‐Regulative Dressing Enables Wound Microenvironment Homeostasis and Accelerates Healing[J]. Advanced Science, 2026, : e78985. DOI: 10.1002/advs.78985.
+
+Yang H, Tan Z, Cheng X, 等. Scalable Bioinspired Janus Fiber Membrane for All‐Season Passive Radiative Cooling and Heating[J]. Advanced Science, 2026, : e78936. DOI: 10.1002/advs.78936.
 
 Zaveri A, Raman A P. Nonreciprocal radiative cooling in asymmetric terrestrial environments[J]. Optics Express, 2026, 34(24): 46754. DOI: 10.1364/oe.612586.
 
