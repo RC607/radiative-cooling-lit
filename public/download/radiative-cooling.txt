@@ -4,6 +4,8 @@ Joo B S, Park H, Kim D, 等. Thermally Anisotropic Cooling Wood With Long‐Term
 
 Yang Y, Tan R, Hu Q, 等. Ice Plant-Inspired Hierarchical Nanofibrous Film for Outdoor-Stable Passive Radiative Cooling[J]. ACS Applied Materials & Interfaces, 2026. DOI: 10.1021/acsami.6c19440.
 
+Ma Y, Yuan Y, Tian Z, 等. Optimization of radiative cooling performance of spatially layered PDMS/PET composite films[J]. Energy and Buildings, 2026, 375: 118584. DOI: 10.1016/j.enbuild.2026.118584.
+
 Yuan S, Zheng W, Xu H, 等. Passive Thermo‐Hygro‐Regulative Dressing Enables Wound Microenvironment Homeostasis and Accelerates Healing[J]. Advanced Science, 2026, : e78985. DOI: 10.1002/advs.78985.
 
 Yang H, Tan Z, Cheng X, 等. Scalable Bioinspired Janus Fiber Membrane for All‐Season Passive Radiative Cooling and Heating[J]. Advanced Science, 2026, : e78936. DOI: 10.1002/advs.78936.
@@ -12,9 +14,13 @@ Zaveri A, Raman A P. Nonreciprocal radiative cooling in asymmetric terrestrial e
 
 Tushe N A, Karua P, Tang S, 等. Shape-memory-enabled structural reconfiguration for overcoming the seasonal trade-off in radiative thermal management[J]. Applied Thermal Engineering, 2026, 311: 134128. DOI: 10.1016/j.applthermaleng.2026.134128.
 
+Sarri A, Kuznik F. Dynamic spectral modeling of PCM-integrated radiative cooling roofs for enhanced thermal regulation in buildings: Application to Arabian and north African climates[J]. Energy and Buildings, 2026, 375: 118568. DOI: 10.1016/j.enbuild.2026.118568.
+
 Xi S, Tan X, Qi G, 等. Hydrophobic Porous Flexible Composite Films with Balanced Optical and Thermal Properties for Outdoor Radiative Cooling[J]. Materials, 2026, 19(23): 4945. DOI: 10.3390/ma19234945.
 
 Zhang L, Li Z, Bashir A, 等. An Aerogel Composite Cooler with Radiative-Phase-Change Hybrid Cooling for Highly Effective Outdoor Electronics Thermal Management[J]. Authorea, 2026. DOI: 10.22541/authorea.15012556/v1.
+
+Ma Y H, Zeng Z, Ma J W, 等. Supramolecularly engineered aerogels for flame-retardant passive daytime radiative cooling[J]. Journal of Material Science and Technology, 2026, 297: 218-226. DOI: 10.1016/j.jmst.2026.10.086.
 
 Yang Y, Yang X Y, Zhang Y, 等. Hierarchical polyvinylidene fluoride-based bilayer porous film for dual-mode solar heating and passive radiative cooling[J]. Solar Energy, 2026, 321: 115388. DOI: 10.1016/j.solener.2026.115388.
 
