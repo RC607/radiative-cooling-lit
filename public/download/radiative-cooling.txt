@@ -1,3 +1,7 @@
+Lv S, Wang J, Zhang Q, 等. Hydration-induced reconfigurable radiative thermal regulation for continental climates[J]. Authorea, 2026. DOI: 10.22541/authorea.15012916/v1.
+
+Arnold M J. SUBTERRANEAN BEDROCK THERMAL-BATTERY BOREFIELDS[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.24660184.
+
 Liu Y, Wang J, Guo X, 等. Integrating photovoltaic–thermal system for agricultural greenhouse thermal management: Theoretical modeling, multi-layer cost control, and sensitivity-aware investment analysis[J]. Case Studies in Thermal Engineering, 2026, 88: 108734. DOI: 10.1016/j.csite.2026.108734.
 
 Joo B S, Park H, Kim D, 等. Thermally Anisotropic Cooling Wood With Long‐Term Environmental Durability[J]. Small Structures, 2026, 7(12): e70677. DOI: 10.1002/sstr.70677.

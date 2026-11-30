@@ -35926,5 +35926,60 @@
   "source": "自动同步",
   "imported_at": "2026-11-29 18:41",
   "url": "https://doi.org/10.1016/j.jmst.2026.10.086"
+ },
+ {
+  "id": "RC-N-949",
+  "category": "white",
+  "sub": "hybrid",
+  "title_zh": "Hydration-induced reconfigurable radiative thermal regulation for continental climates",
+  "title_en": "Hydration-induced reconfigurable radiative thermal regulation for continental climates",
+  "authors": [
+   "Shushan Lv",
+   "Jianguo Wang",
+   "Qingfeng Zhang",
+   "Enda Ci",
+   "Haichen Yao",
+   "Xianglei Liu"
+  ],
+  "journal": "Authorea",
+  "year": 2026,
+  "published": "2026-11-29",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.22541/authorea.15012916/v1",
+  "keywords": [],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Heating and cooling dominate global energy use and carbon emissions, particularly in continental climates with large temperature fluctuations. Passive radiative thermal management provides an energy-free solution but is intrinsically limited to either cooling or heating. Here we report a dynamically reconfigurable radiative thermal regulation device (DRTRD) that integrates solar heating and radiative cooling via hydration-induced reconfiguration. The device consists of a spectrally selective cellulose nanolayer coupled with a solar-thermal phase change composite, enabling rapid switching from the radiative-cooling state to the solar-heating state within 20 s. In the hydrated state, it exhibits high solar absorptivity (0.94), increasing the surface temperature by 9.68 °C above ambient under typical solar irradiation intensity of 500 W m-2. For the dry state, it achieves high solar reflectivity (0.976) and strong infrared emissivity (0.984), delivering a cooling power of 228.6 W m-2. The integrated phase change layer with enthalpy of 154 kJ kg-1 further buffers thermal fluctuations, reducing diurnal temperature variations to ~10 °C under representative continental climates. EnergyPlus simulations across 34 major Chinese cities and 12 representative global climate zones further indicate that the DRTRD can reduce annual HVAC energy use by ~22% and CO2 emissions by up to 29 kg m-2 yr-1.",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-11-30 18:57",
+  "url": "https://doi.org/10.22541/authorea.15012916/v1"
+ },
+ {
+  "id": "RC-N-950",
+  "category": "white",
+  "sub": "organic",
+  "title_zh": "SUBTERRANEAN BEDROCK THERMAL-BATTERY BOREFIELDS",
+  "title_en": "SUBTERRANEAN BEDROCK THERMAL-BATTERY BOREFIELDS",
+  "authors": [
+   "Michael James Arnold"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "year": 2026,
+  "published": "2026-11-29",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.5281/zenodo.24660184",
+  "keywords": [],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "SUBTERRANEAN BEDROCK THERMAL-BATTERY BOREFIELDS Seasonal Thermal Flywheels, Closed-Loop Deep Borehole Heat Exchangers, and Reversible Winter Sky Radiative Discharge for Inland Urban Cooling This multidisciplinary technical monograph presents an integrated engineering architecture for utilizing the natural thermal capacity of continental bedrock to address urban overheating, industrial thermal management, freshwater conservation, electrical grid demand and the expanding cooling requirements of artificial intelligence and high-performance computing infrastructure. The research develops a reversible seasonal thermal-battery system incorporating closed-loop vertical borehole heat exchangers, subterranean thermal energy storage, district cooling networks and winter atmospheric and nocturnal radiative heat rejection. At depths of approximately 150–300 metres, continental bedrock provides a substantial thermal reservoir largely isolated from seasonal surface-temperature fluctuations. The proposed architecture utilizes this natural thermal stability through strategically arranged borefields containing sealed polyethylene circulation loops and thermally conductive grouting materials. During summer operation, unwanted heat from residential buildings, commercial infrastructure, industrial facilities and data centres is transferred into the surrounding bedrock. During winter, the system reverses its thermal function, extracting accumulated heat for beneficial district heating or discharging residual thermal energy through dry-air radiators and sky-facing radiative cooling panels. This …",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-11-30 18:57",
+  "url": "https://doi.org/10.5281/zenodo.24660184"
  }
 ]
