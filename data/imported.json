@@ -35981,5 +35981,37 @@
   "source": "自动同步",
   "imported_at": "2026-11-30 18:57",
   "url": "https://doi.org/10.5281/zenodo.24660184"
+ },
+ {
+  "id": "RC-N-951",
+  "category": "white",
+  "sub": "hybrid",
+  "title_zh": "Synergistic Integration of Hierarchical Composite Nanofillers and Tailored Molecular Structure of Waterborne Polyurethane for Passive Daytime Radiative Cooling Coating",
+  "title_en": "Synergistic Integration of Hierarchical Composite Nanofillers and Tailored Molecular Structure of Waterborne Polyurethane for Passive Daytime Radiative Cooling Coating",
+  "authors": [
+   "Xiaoxiao Yang",
+   "Chen Zhou",
+   "Nana Zhao",
+   "Jiahe Li",
+   "Aiyao Zhou",
+   "Jikun Cong",
+   "Zhicheng Pan",
+   "Mingwang Pan"
+  ],
+  "journal": "ACS Applied Nano Materials",
+  "year": 2026,
+  "published": "2026-11-30",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1021/acsanm.6c05330",
+  "keywords": [],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Polymer-based passive daytime radiative cooling (PDRC) coatings are promising for sustainable thermal management. However, simultaneously achieving high solar reflectance, high mid-infrared emissivity, and long-term environmental durability remains a significant challenge. To address this issue, incorporating nanomaterials into polymer matrices offers a promising strategy for enhancing solar reflectance, while appropriate polymer design is essential for maintaining efficient thermal radiation and environmental stability. Herein, a reliable PDRC coating was developed by incorporating nonspherical PVDF@SiO2 nanoparticles as the key nanofiller into a modified waterborne polyurethane (WPU) matrix, together with microscale BaSO4 particles. Fluorinated and siloxane moieties were incorporated into the WPU backbone to enhance weatherability and mid-infrared emissivity, while nanoscale PVDF@SiO2 and microscale BaSO4 fillers were introduced to construct multiscale scattering interfaces for broadband solar reflection. The optimized WPUFSi-B-D coating achieved a solar reflectance of 93.0% and an infrared emissivity of 95.4%, delivering a temperature reduction of 9 °C under a solar irradiance of 500 W·m−2 and a theoretical net cooling power of 57.54 W·m−2. Notably, the coating maintained structural integrity and stable spectral selectivity after 300 h of accelerated UV aging, demonstrating reliable cooling performance and environmental durability.",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-01 19:50",
+  "url": "https://doi.org/10.1021/acsanm.6c05330"
  }
 ]
