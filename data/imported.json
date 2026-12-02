@@ -36013,5 +36013,38 @@
   "source": "自动同步",
   "imported_at": "2026-12-01 19:50",
   "url": "https://doi.org/10.1021/acsanm.6c05330"
+ },
+ {
+  "id": "RC-N-952",
+  "category": "white",
+  "sub": "inorganic",
+  "title_zh": "Patent Free Ideas: defensive publications (CC0)",
+  "title_en": "Patent Free Ideas: defensive publications (CC0)",
+  "authors": [
+   "s-tory"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "year": 2026,
+  "published": "2026-12-01",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.5281/zenodo.24702933",
+  "keywords": [
+   "defensive publication",
+   "prior art",
+   "public domain",
+   "CC0",
+   "patent avoidance",
+   "open licensing",
+   "multilingual documentation"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Defensive publications of potentially patentable ideas, released to establish prior art and keep them in the public domain under CC0 1.0. Each idea is in ideas/NNNN_ / with English (en.md), Japanese (jp.md) and Simplified Chinese (cn.md) versions and a representative drawing (figure.svg). Examiners and applicants may cite every configuration, method and variant as prior art. 特許になりそうなアイデアを先回りで公知化(防衛的公開)し、CC0 でパブリックドメインとして残すためのリポジトリ。各アイデアは英語・日本語・簡体中文と代表図つき。 将可能获得专利的构思以防御性公开方式提前公开,使其成为现有技术,并以 CC0 贡献至公有领域。每项构思均附英文、日文、简体中文版本及代表图。 Disclosures / 公開アイデア / 公开构思 0000 — Distributed orbital compute satellite & migratory computing (分散型宇宙演算衛星・渡り鳥コンピューティング / 分布式在轨计算卫星与候鸟式计算): flat-panel space data-center satellites with a solar layer and a radiator separated by insulation, compute dies tiled across the whole radiator for passive radiative cooling with no liquid loop, a co-packaged-optics 2D mesh/torus between dies, and battery-less operation in which the compute context (e.g., KV cache) is handed over inter-satellite optical links to a sunlit satellite before eclipse. Also: radiator fins with view-factor spacing, mesh fault rerouting, hinge-less formation flying, power/radiator/compute tiles, continuous state replication, dawn-dusk SSO. 0001 — Flag-type outgoing-mail signal device for homes and pickup along the delivery route (住宅向け旗式郵便差出し通知装置と配達経路上での取集方法 / 面向住宅的旗式寄件通知装置及沿投递路线的收寄方法): a small outgoing-mail box with a bistable, unpowered flag at each house (resident raises, carrier lowers), read by the carrier while already on the delivery round, to replace or reduce collection rounds of rar…",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-02 19:48",
+  "url": "https://doi.org/10.5281/zenodo.24702933"
  }
 ]
