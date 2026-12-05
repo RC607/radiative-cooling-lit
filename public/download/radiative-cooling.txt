@@ -1,14 +1,24 @@
+Diri B Ş. Development and Evaluation of Details for Hygrothermal Performance in Log House Structures; Antalya Example[J]. Buildings, 2026, 16(23): 4867. DOI: 10.3390/buildings16234867.
+
+Fan C, Ren C, Xie H, 等. Genetic algorithm optimized dual MIM colored radiative coolers: design and cooling performance[J]. Physica Scripta, 2026. DOI: 10.1088/1402-4896/aeca7e.
+
 Ghouili K A E. ARACHNE: a theoretical study of a spider robot that builds habitats from lunar or Martian regolith (v1.0, FR + EN + AR + ZH)[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.24795242.
+
+Liu X, Yang Y, Ming Y, 等. Efficient solar energy utilization via Photovoltaics coupled with thermal and optical management technologies[J]. Renewable and Sustainable Energy Reviews, 2026, 247: 117765. DOI: 10.1016/j.rser.2026.117765.
 
 Han X, Zhang Y, Zhao Y, 等. Mesoporous BN@SiO2 Core–Shell Scatterers Enable All-Day Passive Radiative Cooling in PDMS Photonic Films[J]. ACS Applied Materials & Interfaces, 2026. DOI: 10.1021/acsami.6c18883.
 
 Lejeune J, Mulot--Hauriez M, Vroman P. Preliminary study of textile structures regarding their photonic radiative cooling properties[J]. Journal of Thermal Analysis and Calorimetry, 2026. DOI: 10.1007/s10973-026-16747-y.
+
+Lin Y, Li X, Duan Y, 等. Self‐Evolving Gradient Engineering Enables Single‐Step, Scalable Fabrication of High‐Performance Radiative Cooling Coatings[J]. Small, 2026, : e77062. DOI: 10.1002/smll.77062.
 
 Xin B, Lv S, Qi S, 等. A Multilayer Barrier Textile Integrated with High Efficiency Wicking‐Drying and Radiative Cooling[J]. Advanced Functional Materials, 2026, : e79943. DOI: 10.1002/adfm.79943.
 
 Park J, Lim H, Ha J, 等. Industrial-scale manufacturing and real-world deployment of radiative cooling paint for effective heat mitigation and energy saving[J]. Solar Energy Materials and Solar Cells, 2026, 311: 114868. DOI: 10.1016/j.solmat.2026.114868.
 
 Zhu Z, Yang C, Du S, 等. Smart Thermochromic Nanofiber Membrane/Hydrogel Composite Material with a Wave-Like Surface for Radiative and Evaporative Cooling[J]. ACS Applied Polymer Materials, 2026. DOI: 10.1021/acsapm.6c03943.
+
+Ni J, Wang R H, Jin C, 等. A Lightweight and thermally insulating silica ceramic for continuous passive radiative cooling[J]. Journal of Material Science and Technology, 2026. DOI: 10.1016/j.jmst.2026.11.057.
 
 Chen H, Lin K T, He H, 等. Artificial intelligence-assisted photothermal design for solar harvesting and radiative cooling: Fundamentals, recent advances, and beyond[J]. Nano Energy, 2026, : 112675. DOI: 10.1016/j.nanoen.2026.112675.
 
