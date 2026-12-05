@@ -36227,5 +36227,66 @@
   "source": "自动同步",
   "imported_at": "2026-12-04 09:31",
   "url": "https://doi.org/10.1016/j.nanoen.2026.112675"
+ },
+ {
+  "id": "RC-N-958",
+  "category": "white",
+  "sub": "wearable",
+  "title_zh": "Preliminary study of textile structures regarding their photonic radiative cooling properties",
+  "title_en": "Preliminary study of textile structures regarding their photonic radiative cooling properties",
+  "authors": [
+   "Joseph Lejeune",
+   "Mathys Mulot--Hauriez",
+   "Philippe Vroman"
+  ],
+  "journal": "Journal of Thermal Analysis and Calorimetry",
+  "year": 2026,
+  "published": "2026-12-03",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1007/s10973-026-16747-y",
+  "keywords": [
+   "near-infrared reflectance",
+   "heat waves",
+   "thermal comfort",
+   "woven fabrics",
+   "knitted fabrics",
+   "nonwoven fabrics",
+   "fiber diameter",
+   "basis weight"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Heat waves are becoming increasingly frequent worldwide and are expected to grow more intense and hazardous to human health. Among the simplest and most sustainable mitigation strategies are radiative cooling textile fabrics. This study explores the passive radiative cooling potential of various textile materials as a means to enhance thermal comfort during heat waves. A series of eleven fabrics, including woven, knitted, and nonwoven structures made from polyester, cotton, flax, and specialty fibres, were assessed without coatings or chemical additives. Key structural factors such as fibre diameter, basis weight, porosity, colour lightness, and air permeability were evaluated. Near-infrared (NIR) reflectivity was measured using spectroscopy, and a simulated solar irradiation bench characterized fabric thermal behaviour. Results show that colour lightness strongly influences NIR reflectivity, with lighter fabrics exhibiting higher reflectance. Microfibres (< 10 µm) and specialty pie-wedge fibres demonstrated enhanced reflectivity, reaching up to ~ 65%, whereas darker and coarse-fibre fabrics performed significantly lower. Air permeability was inversely correlated with reflectivity, particularly in nonwoven samples. Infrared exposure tests indicated that higher NIR reflectivity generally reduced sub-fabric temperature, supporting its relevance for summer garments. Natural flax fabrics also showed promising protective performance despite lower optical uniformity. Overall, the work highlights the importance of structural textile parameters for radiative cooling performance and…",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-05 00:41",
+  "url": "https://doi.org/10.1007/s10973-026-16747-y"
+ },
+ {
+  "id": "RC-N-959",
+  "category": "white",
+  "sub": "special",
+  "title_zh": "ARACHNE: a theoretical study of a spider robot that builds habitats from lunar or Martian regolith (v1.0, FR + EN + AR + ZH)",
+  "title_en": "ARACHNE: a theoretical study of a spider robot that builds habitats from lunar or Martian regolith (v1.0, FR + EN + AR + ZH)",
+  "authors": [
+   "Karim Adamini El Ghouili"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "year": 2026,
+  "published": "2026-12-03",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.5281/zenodo.24795242",
+  "keywords": [],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "ARACHNE is a theoretical concept for an eight-legged spider robot that ingests lunar or Martian regolith, sorts it, melts it with microwaves and deposits it layer by layer as a continuous bead to build a habitable ribbed vault. No experiment has been carried out (TRL 2). From explicit assumptions, a parametric budget for a 10 m inner-diameter ogival shell of 6 cm equivalent thickness (about 17.9 t) gives about 12.0 MWh of processing energy (13.8 MWh including a 300 W/robot overhead), 41.5 days with six robots at 3 kg/h, and 25.6 t of ingested regolith. Radiative cooling of a 12 mm bead (900 K within about 89 s) makes preheating of the previous layer mandatory. The electricity-to-heat efficiency dominates the uncertainty (8.6 to 20.0 MWh for 70 % to 30 %). The preprint separates what is calculated, documented, assumed and to be tested; continuous bead welding in vacuum and a robot building on its own structure are the two key unproven hypotheses. Indicative preprint, not peer-reviewed. Text, calculations and data figures were produced with the assistance of Claude (Anthropic); the two illustrations are AI-generated and are not results. The author designed the concept and is responsible for the content. Résumé (FR) : ARACHNE est un concept théorique de robot-araignée à huit pattes qui ingère le régolithe lunaire ou martien, le trie, le fond par micro-ondes et le dépose couche par couche en cordon continu pour édifier une voûte nervurée habitable. Aucun essai n'a été réalisé (TRL 2). Pour une coque ogivale de 10 m de diamètre intérieur et 6 cm d'épaisseur équivalente (≈ 17,9 t…",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-05 00:41",
+  "url": "https://doi.org/10.5281/zenodo.24795242"
  }
 ]

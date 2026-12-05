@@ -1,4 +1,8 @@
+Ghouili K A E. ARACHNE: a theoretical study of a spider robot that builds habitats from lunar or Martian regolith (v1.0, FR + EN + AR + ZH)[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.24795242.
+
 Han X, Zhang Y, Zhao Y, 等. Mesoporous BN@SiO2 Core–Shell Scatterers Enable All-Day Passive Radiative Cooling in PDMS Photonic Films[J]. ACS Applied Materials & Interfaces, 2026. DOI: 10.1021/acsami.6c18883.
+
+Lejeune J, Mulot--Hauriez M, Vroman P. Preliminary study of textile structures regarding their photonic radiative cooling properties[J]. Journal of Thermal Analysis and Calorimetry, 2026. DOI: 10.1007/s10973-026-16747-y.
 
 Xin B, Lv S, Qi S, 等. A Multilayer Barrier Textile Integrated with High Efficiency Wicking‐Drying and Radiative Cooling[J]. Advanced Functional Materials, 2026, : e79943. DOI: 10.1002/adfm.79943.
 
