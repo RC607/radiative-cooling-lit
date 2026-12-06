@@ -1,16 +1,12 @@
 {
- "last_run": "2026-12-05T23:52:25.026Z",
- "last_success": "2026-12-05T23:52:25.026Z",
- "last_new": 5,
- "total_added": 66,
+ "last_run": "2026-12-06T23:58:03.623Z",
+ "last_success": "2026-12-06T23:58:03.623Z",
+ "last_new": 1,
+ "total_added": 67,
  "last_error": "",
- "scans": 19,
+ "scans": 20,
  "last_ids": [
-  "RC-N-960",
-  "RC-N-961",
-  "RC-N-962",
-  "RC-N-963",
-  "RC-N-964"
+  "RC-N-965"
  ],
  "scanned": 900,
  "window_days": 60,

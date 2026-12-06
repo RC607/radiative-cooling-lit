@@ -2,6 +2,8 @@ Diri B Ş. Development and Evaluation of Details for Hygrothermal Performance in
 
 Fan C, Ren C, Xie H, 等. Genetic algorithm optimized dual MIM colored radiative coolers: design and cooling performance[J]. Physica Scripta, 2026. DOI: 10.1088/1402-4896/aeca7e.
 
+Novytskyi A. Mineral Fibre Formation under Reduced Gravity and Vacuum: Physical Mechanisms, Process Stability and Technological Challenges[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.24845660.
+
 Ghouili K A E. ARACHNE: a theoretical study of a spider robot that builds habitats from lunar or Martian regolith (v1.0, FR + EN + AR + ZH)[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.24795242.
 
 Liu X, Yang Y, Ming Y, 等. Efficient solar energy utilization via Photovoltaics coupled with thermal and optical management technologies[J]. Renewable and Sustainable Energy Reviews, 2026, 247: 117765. DOI: 10.1016/j.rser.2026.117765.

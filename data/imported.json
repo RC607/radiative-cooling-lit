@@ -36447,5 +36447,38 @@
   "source": "自动同步",
   "imported_at": "2026-12-05 23:52",
   "url": "https://doi.org/10.1016/j.jmst.2026.11.057"
+ },
+ {
+  "id": "RC-N-965",
+  "category": "white",
+  "sub": "special",
+  "title_zh": "Mineral Fibre Formation under Reduced Gravity and Vacuum: Physical Mechanisms, Process Stability and Technological Challenges",
+  "title_en": "Mineral Fibre Formation under Reduced Gravity and Vacuum: Physical Mechanisms, Process Stability and Technological Challenges",
+  "authors": [
+   "Aleksandr Novytskyi"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "year": 2026,
+  "published": "2026-12-04",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.5281/zenodo.24845660",
+  "keywords": [
+   "reduced gravity",
+   "lunar manufacturing",
+   "capillary forces",
+   "meniscus formation",
+   "radiative cooling",
+   "process stability",
+   "lunar environment"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "This study presents an integrated physical and analytical assessment of continuous mineral fibre formation under reduced gravity and deep vacuum. A comparative methodology is proposed to evaluate, separately and jointly, the effects of gravity and the absence of a gaseous environment on mineral melt feeding, meniscus formation, capillary phenomena, thermal balance, drawing stability and subsequent processing operations. Reduced gravity changes the relative contributions of hydrostatic and capillary forces. Direct geometric scaling of conventional bushing elements therefore cannot simultaneously preserve the hydraulic and capillary conditions of fibre formation within the models considered. Analytical models are used to examine the effect of eliminating gas-mediated heat transfer on the length of the viscously deformable zone and the conditions governing disturbance development during fibre drawing. Competing physical mechanisms that may stabilise or destabilise the process are considered. Radiative cooling calculations for an isolated model filament of 15 µm diameter, drawn at 3000 m/min, with an assumed initial temperature of 1320 °C, a radiative surroundings temperature of 20 °C and unit effective emissivity within the grey-surface model, give a cooling distance of approximately 86 m to reach 100 °C. The limitations of conventional fibre sizing and winding methods, together with the prospects for using different classes of bushing materials in the lunar environment, are examined. The analysis establishes the need to distinguish the physical possibility of continuous fibre…",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-06 23:58",
+  "url": "https://doi.org/10.5281/zenodo.24845660"
  }
 ]
