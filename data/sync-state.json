@@ -1,10 +1,10 @@
 {
- "last_run": "2026-12-06T23:58:03.623Z",
- "last_success": "2026-12-06T23:58:03.623Z",
- "last_new": 1,
+ "last_run": "2026-12-08T05:59:25.798Z",
+ "last_success": "2026-12-08T05:59:25.798Z",
+ "last_new": 0,
  "total_added": 67,
  "last_error": "",
- "scans": 20,
+ "scans": 21,
  "last_ids": [
   "RC-N-965"
  ],
