@@ -36480,5 +36480,49 @@
   "source": "自动同步",
   "imported_at": "2026-12-06 23:58",
   "url": "https://doi.org/10.5281/zenodo.24845660"
+ },
+ {
+  "id": "RC-N-966",
+  "category": "white",
+  "sub": "hybrid",
+  "title_zh": "Electrospun Nanofibers for Passive Daytime Radiative Cooling: Fundamental Mechanisms, Sustainable Strategies and Future Perspectives",
+  "title_en": "Electrospun Nanofibers for Passive Daytime Radiative Cooling: Fundamental Mechanisms, Sustainable Strategies and Future Perspectives",
+  "authors": [
+   "Bo Han Yang",
+   "Linkon Irfanul Gony",
+   "Yiming Li",
+   "Chang Liu",
+   "Rui Ke",
+   "Uzzal Roy",
+   "Jinbo Yao",
+   "Qi Zhou",
+   "Yanbo Liu",
+   "Guangping Han",
+   "Yen Wei"
+  ],
+  "journal": "Laser & Photonics Review",
+  "year": 2026,
+  "published": "2026-12-07",
+  "volume": "",
+  "issue": "",
+  "pages": "e72306",
+  "doi": "10.1002/lpor.72306",
+  "keywords": [
+   "passive daytime radiative cooling",
+   "electrospun nanofibers",
+   "solar reflectance",
+   "Mie scattering",
+   "core-shell nanofibers",
+   "hierarchical porous structure",
+   "needleless electrospinning",
+   "roll-to-roll processing"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Passive daytime radiative cooling (PDRC) offers a zero‐energy pathway to mitigate global cooling demand, yet its practical deployment is hindered by trade‐offs among optical efficiency, mechanical robustness, scalability, and environmental durability. Electrospun nanofibers (ENFs) address these challenges through their intrinsically porous architecture, high surface‐area‐to‐volume ratio, and tunable composition, enabling simultaneous high solar reflectance (>95%) and strong thermal emission within the atmospheric window (8–13 µm). This review systematically integrates fundamental PDRC principles with ENF‐specific scattering and emission mechanisms, critically evaluating polymeric, inorganic, bio‐based, and hybrid material systems. We elucidate how hollow, core‐shell, and hierarchical porous architectures amplify Mie scattering and phonon‐polariton resonances, while advanced electrospinning configurations bridge the gap between laboratory precision and industrial production, from single‐needle to scalable needleless platforms. Emerging applications in building envelopes, smart textiles, electronics, automotive glazing, and photovoltaic systems are assessed against real‐world performance metrics, revealing persistent gaps in long‐term weathering and lifecycle sustainability. We further identify key bottlenecks: maintaining optical uniformity in roll‐to‐roll manufacturing, mitigating UV‐induced degradation, decoupling thickness‐dependent reflectance from breathability in wearables. We propose design strategies of ENF‐based PDRC to resolve current trade‐offs, including gradient…",
+  "review": true,
+  "type": "综述",
+  "source": "自动同步",
+  "imported_at": "2026-12-09 03:19",
+  "url": "https://doi.org/10.1002/lpor.72306"
  }
 ]
