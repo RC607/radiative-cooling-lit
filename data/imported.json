@@ -36524,5 +36524,50 @@
   "source": "自动同步",
   "imported_at": "2026-12-09 03:19",
   "url": "https://doi.org/10.1002/lpor.72306"
+ },
+ {
+  "id": "RC-N-967",
+  "category": "white",
+  "sub": "hybrid",
+  "title_zh": "Butterfly-inspired, nano-cement-engineered wood aerogel for superhydrophobic and flame-retardant passive daytime cooling",
+  "title_en": "Butterfly-inspired, nano-cement-engineered wood aerogel for superhydrophobic and flame-retardant passive daytime cooling",
+  "authors": [
+   "Chen Lu",
+   "Kaili Wang",
+   "Yue Li",
+   "Wenjuan Huang",
+   "Youming Dong",
+   "Yahui Cai",
+   "Dan Bi Tian",
+   "Jin Wang",
+   "Jianwei Zhao",
+   "Xiaorong Liu",
+   "Jianzhang Li",
+   "Wenshuai Chen"
+  ],
+  "journal": "Nano Research",
+  "year": 2026,
+  "published": "2026-12-08",
+  "volume": "20",
+  "issue": "2",
+  "pages": "94909199",
+  "doi": "10.26599/nr.2026.94909199",
+  "keywords": [
+   "radiative cooling",
+   "biomimetic materials",
+   "superhydrophobicity",
+   "flame retardancy",
+   "solar reflectance",
+   "infrared emissivity",
+   "weathering durability",
+   "cooling energy savings"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Bio-based radiative cooling materials offer a promising pathway toward sustainable and carbon-free thermal management. However, their practical application is often constrained by limited cooling efficiency, inherent hydrophilicity, and flammability. Inspired by the photonic architecture of Pieris rapae butterfly wings, a biomimetic wood cement aerogel featuring a “pane-nanobeads” structure was developed. This was achieved through in-situ anchoring of cement-based nanoparticles followed by fluorination modification. Benefiting from its unique bioinspired design, the resulting aerogel exhibited a high solar reflectance of 91.3% and an infrared emissivity of 99.1%, enabling a cooling temperature of 11.6 °C and a net cooling power of 84.8 W/m2 under solar irradiance of 800 W/m2. In hot regions of China, this performance translates to annual cooling energy savings of approximately 43.6 MJ/m2. Furthermore, the material demonstrated exceptional superhydrophobicity, flame resistance, and remarkable environmental durability. Even after severe accelerated weathering involving extreme thermal cycling and intense UV irradiation, the aerogel maintained its structural integrity, superhydrophobicity, and a robust cooling drop of 9.4 °C. This work presents a scalable and effective strategy for designing high-performance, fire-safe radiative cooling materials, advancing the development of eco-friendly passive cooling technologies.",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-10 07:24",
+  "url": "https://doi.org/10.26599/nr.2026.94909199"
  }
 ]
