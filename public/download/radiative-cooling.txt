@@ -1,3 +1,7 @@
+Dimogerontaki N, Matthaiakakis N, Papanikolaou N, 等. Anti‐Reflection and Radiative Cooling Properties of a Transparent Nanoimprinted Polymer Film Coated With an AlOOH Layer[J]. Advanced Materials Interfaces, 2026, : e70722. DOI: 10.1002/admi.70722.
+
+Shivashankar P, Whittle A, Salamone S. Guided-wave tomographic localization of simulated debonding in passive radiative cooling films bonded to steel plates[J]. Smart Materials and Structures, 2026. DOI: 10.1088/1361-665x/aecc84.
+
 Lu C, Wang K, Li Y, 等. Butterfly-inspired, nano-cement-engineered wood aerogel for superhydrophobic and flame-retardant passive daytime cooling[J]. Nano Research, 2026, 20(2): 94909199. DOI: 10.26599/nr.2026.94909199.
 
 Yang B H, Gony L I, Li Y, 等. Electrospun Nanofibers for Passive Daytime Radiative Cooling: Fundamental Mechanisms, Sustainable Strategies and Future Perspectives[J]. Laser & Photonics Review, 2026, : e72306. DOI: 10.1002/lpor.72306.
@@ -27,6 +31,8 @@ Zhu Z, Yang C, Du S, 等. Smart Thermochromic Nanofiber Membrane/Hydrogel Compos
 Ni J, Wang R H, Jin C, 等. A Lightweight and thermally insulating silica ceramic for continuous passive radiative cooling[J]. Journal of Material Science and Technology, 2026. DOI: 10.1016/j.jmst.2026.11.057.
 
 Chen H, Lin K T, He H, 等. Artificial intelligence-assisted photothermal design for solar harvesting and radiative cooling: Fundamentals, recent advances, and beyond[J]. Nano Energy, 2026, : 112675. DOI: 10.1016/j.nanoen.2026.112675.
+
+Zhang L, Cao Y, Zhou F, 等. Multifunctional colored smart windows integrating passive radiative cooling and voltage-tunable patterned display[J]. Chemical Engineering Journal, 2026, : 185225. DOI: 10.1016/j.cej.2026.185225.
 
 s-tory. Patent Free Ideas: defensive publications (CC0)[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.24702933.
 

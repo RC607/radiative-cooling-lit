@@ -1,1 +1,1 @@
-{"generated_at":"2026-12-10T07:24:16.754Z","count":1015,"sharded":false,"shards":{},"load_strategy":{"search":"客户端精确子串匹配（/data/literature.json），中文不拆字","favorites":"/data/index.json（轻量索引，无摘要）","export":"/data/citations.json（点击题录或导出时按需加载）","full":"/data/literature.json（全量，供外部消费）"}}
+{"generated_at":"2026-12-11T08:56:46.768Z","count":1018,"sharded":false,"shards":{},"load_strategy":{"search":"客户端精确子串匹配（/data/literature.json），中文不拆字","favorites":"/data/index.json（轻量索引，无摘要）","export":"/data/citations.json（点击题录或导出时按需加载）","full":"/data/literature.json（全量，供外部消费）"}}
