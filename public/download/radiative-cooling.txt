@@ -1,8 +1,16 @@
 Dimogerontaki N, Matthaiakakis N, Papanikolaou N, 等. Anti‐Reflection and Radiative Cooling Properties of a Transparent Nanoimprinted Polymer Film Coated With an AlOOH Layer[J]. Advanced Materials Interfaces, 2026, : e70722. DOI: 10.1002/admi.70722.
 
+Tian X, Xiao G, Li Y, 等. Cellulose‐Based Composite Coatings for Passive Radiative Cooling[J]. Advanced Engineering Materials, 2026, : e71470. DOI: 10.1002/adem.71470.
+
 Shivashankar P, Whittle A, Salamone S. Guided-wave tomographic localization of simulated debonding in passive radiative cooling films bonded to steel plates[J]. Smart Materials and Structures, 2026. DOI: 10.1088/1361-665x/aecc84.
 
+Khan M S I, Rahman A U, Zahid A, 等. Self‐Powered Dual Functional Hierarchical Meta Fabrics for Efficient Radiative Cooling and Piezoelectric Energy Harvesting Under Extreme Atmospheric Conditions[J]. Advanced Materials Technologies, 2026, : e71539. DOI: 10.1002/admt.71539.
+
+Zhao S, Ma H, He Y, 等. Wavelength‐Matched Multilayer Polyurethane Composites for High‐Performance Passive Radiative Cooling[J]. Journal of Applied Polymer Science, 2026, : e71903. DOI: 10.1002/app.71903.
+
 Lu C, Wang K, Li Y, 等. Butterfly-inspired, nano-cement-engineered wood aerogel for superhydrophobic and flame-retardant passive daytime cooling[J]. Nano Research, 2026, 20(2): 94909199. DOI: 10.26599/nr.2026.94909199.
+
+Ou-Yang J, Wang C, Hu C, 等. Gradient-delignified wood with a dual-scale particle coating for passive radiative cooling[J]. Energy and Buildings, 2026, 376: 118665. DOI: 10.1016/j.enbuild.2026.118665.
 
 Yang B H, Gony L I, Li Y, 等. Electrospun Nanofibers for Passive Daytime Radiative Cooling: Fundamental Mechanisms, Sustainable Strategies and Future Perspectives[J]. Laser & Photonics Review, 2026, : e72306. DOI: 10.1002/lpor.72306.
 
@@ -13,6 +21,8 @@ Fan C, Ren C, Xie H, 等. Genetic algorithm optimized dual MIM colored radiative
 Novytskyi A. Mineral Fibre Formation under Reduced Gravity and Vacuum: Physical Mechanisms, Process Stability and Technological Challenges[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.24845660.
 
 Ghouili K A E. ARACHNE: a theoretical study of a spider robot that builds habitats from lunar or Martian regolith (v1.0, FR + EN + AR + ZH)[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.24795242.
+
+Yu Y, Fei F, Ye H, 等. Dual-mode wood film with hierarchical micro/nanostructure for all-season passive thermal management[J]. Nano Research, 2026. DOI: 10.26599/nr.2027.94909391.
 
 Liu X, Yang Y, Ming Y, 等. Efficient solar energy utilization via Photovoltaics coupled with thermal and optical management technologies[J]. Renewable and Sustainable Energy Reviews, 2026, 247: 117765. DOI: 10.1016/j.rser.2026.117765.
 
