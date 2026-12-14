@@ -1,3 +1,7 @@
+Wang Y, Guo J, Xu L, 等. Macro-scale Janus radiative cooling louvers with asymmetric geometry for directional thermal regulation of photovoltaic facades[J]. Applied Thermal Engineering, 2026, 314: 134378. DOI: 10.1016/j.applthermaleng.2026.134378.
+
+Zhou J, Wang Z, Li D, 等. A flexible radiative thermal regulation packaging enabled by spectrally engineered nanocomposites for postharvest fruit preservation[J]. FlexMat, 2026. DOI: 10.1002/flm2.70191.
+
 Mao M, Shi H, Zhang Y, 等. Cellulose Aerogel with Low Thermal Conductivity for Efficient Radiative Cooling[J]. Gels, 2026, 12(12): 1139. DOI: 10.3390/gels12121139.
 
 Wang D, Cao Y, Zhang R, 等. Recent advances in cellulose-based radiative cooling materials: From material design to practical applications[J]. Renewable and Sustainable Energy Reviews, 2026, 247: 117800. DOI: 10.1016/j.rser.2026.117800.
@@ -11,6 +15,8 @@ Tian X, Xiao G, Li Y, 等. Cellulose‐Based Composite Coatings for Passive Radi
 Shivashankar P, Whittle A, Salamone S. Guided-wave tomographic localization of simulated debonding in passive radiative cooling films bonded to steel plates[J]. Smart Materials and Structures, 2026. DOI: 10.1088/1361-665x/aecc84.
 
 Khan M S I, Rahman A U, Zahid A, 等. Self‐Powered Dual Functional Hierarchical Meta Fabrics for Efficient Radiative Cooling and Piezoelectric Energy Harvesting Under Extreme Atmospheric Conditions[J]. Advanced Materials Technologies, 2026, : e71539. DOI: 10.1002/admt.71539.
+
+Gul U, Tao Z, Malik Z, 等. Spectrally engineered fluoropolymer-free bilayer coating for passive radiative cooling of building envelopes[J]. Developments in the Built Environment, 2026, 29: 101145. DOI: 10.1016/j.dibe.2026.101145.
 
 Zhao S, Ma H, He Y, 等. Wavelength‐Matched Multilayer Polyurethane Composites for High‐Performance Passive Radiative Cooling[J]. Journal of Applied Polymer Science, 2026, : e71903. DOI: 10.1002/app.71903.
 
