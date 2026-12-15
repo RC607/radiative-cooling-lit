@@ -1,3 +1,9 @@
+Chen Y, Liu L, Sun H, 等. Aerogel‐Functional‐Units Strategy Toward Super‐Flexible Aluminum Oxide‐Based Aerogels[J]. Advanced Functional Materials, 2026, : e80283. DOI: 10.1002/adfm.80283.
+
+Huang X, Dai T, Chen H, 等. Passive daytime radiative cooling under simulated extraterrestrial conditions: From ideal limits to boundary-constrained performance[J]. Applied Physics Letters, 2026, 129(24): 242201. DOI: 10.1063/5.0350051.
+
+Yalduz H. Graded-index SiO2 micro-pyramid emitters for climate-adaptive daytime radiative cooling: full-wave FDTD analysis, nanoporous scattering limits and location-specific performance[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.25163036.
+
 Wang Y, Guo J, Xu L, 等. Macro-scale Janus radiative cooling louvers with asymmetric geometry for directional thermal regulation of photovoltaic facades[J]. Applied Thermal Engineering, 2026, 314: 134378. DOI: 10.1016/j.applthermaleng.2026.134378.
 
 Zhou J, Wang Z, Li D, 等. A flexible radiative thermal regulation packaging enabled by spectrally engineered nanocomposites for postharvest fruit preservation[J]. FlexMat, 2026. DOI: 10.1002/flm2.70191.
