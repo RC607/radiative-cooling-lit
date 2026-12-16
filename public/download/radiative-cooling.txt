@@ -1,3 +1,13 @@
+Nie S, Xia C, Wang J, 等. Continuously passive atmospheric water harvesting through temporally decoupled solar energy storage and radiative cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta03903k.
+
+Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
+
+Perrakis G, Pediaditis L, Mpoutzikas A, 等. Refractive-Index-Engineered Nano-Micro Mechanically Stable Bilayer for Enhanced Antireflection and Passive Radiative Cooling across Diverse Bandgap Photovoltaics[J]. Research Square, 2026. DOI: 10.21203/rs.3.rs-11927403/v1.
+
+Gautam K, Tripathi S, Maiti P, 等. Ultraviolet Aging Characteristics of Colored Daytime Radiative Cooling Coatings and Machine-Based Learning Prediction[J]. ACS Applied Polymer Materials, 2026. DOI: 10.1021/acsapm.6c03050.
+
+Liu J, Luo L, Hasan M Z, 等. Waste cotton-derived degradable radiative cooling film for efficient food preservation[J]. Industrial Crops and Products, 2026, 255: 124994. DOI: 10.1016/j.indcrop.2026.124994.
+
 Chen Y, Liu L, Sun H, 等. Aerogel‐Functional‐Units Strategy Toward Super‐Flexible Aluminum Oxide‐Based Aerogels[J]. Advanced Functional Materials, 2026, : e80283. DOI: 10.1002/adfm.80283.
 
 Huang X, Dai T, Chen H, 等. Passive daytime radiative cooling under simulated extraterrestrial conditions: From ideal limits to boundary-constrained performance[J]. Applied Physics Letters, 2026, 129(24): 242201. DOI: 10.1063/5.0350051.
