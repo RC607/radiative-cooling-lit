@@ -2,6 +2,8 @@ Nie S, Xia C, Wang J, 等. Continuously passive atmospheric water harvesting thr
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+Liu J, Yao F, Yi T, 等. Engineering a sustainable cork-PLA biocomposite with coupled thermal management and multifunctional protection for low-altitude packaging[J]. European Journal of Wood and Wood Products, 2026, 85(1): 2. DOI: 10.1007/s00107-026-02534-x.
+
 Perrakis G, Pediaditis L, Mpoutzikas A, 等. Refractive-Index-Engineered Nano-Micro Mechanically Stable Bilayer for Enhanced Antireflection and Passive Radiative Cooling across Diverse Bandgap Photovoltaics[J]. Research Square, 2026. DOI: 10.21203/rs.3.rs-11927403/v1.
 
 Gautam K, Tripathi S, Maiti P, 等. Ultraviolet Aging Characteristics of Colored Daytime Radiative Cooling Coatings and Machine-Based Learning Prediction[J]. ACS Applied Polymer Materials, 2026. DOI: 10.1021/acsapm.6c03050.

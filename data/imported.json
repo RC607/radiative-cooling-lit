@@ -37440,5 +37440,47 @@
   "source": "自动同步",
   "imported_at": "2026-12-16 08:23",
   "url": "https://doi.org/10.1016/j.indcrop.2026.124994"
+ },
+ {
+  "id": "RC-N-990",
+  "category": "white",
+  "sub": "hybrid",
+  "title_zh": "Engineering a sustainable cork-PLA biocomposite with coupled thermal management and multifunctional protection for low-altitude packaging",
+  "title_en": "Engineering a sustainable cork-PLA biocomposite with coupled thermal management and multifunctional protection for low-altitude packaging",
+  "authors": [
+   "Jiachen Liu",
+   "Fengbiao Yao",
+   "Tengfei Yi",
+   "Xudong Gao",
+   "Xiaoliang Wang",
+   "Xiaojie Hu",
+   "Baoxuan Liu",
+   "Xiaoying Dong",
+   "Yongfeng Li"
+  ],
+  "journal": "European Journal of Wood and Wood Products",
+  "year": 2026,
+  "published": "2026-12-16",
+  "volume": "85",
+  "issue": "1",
+  "pages": "2",
+  "doi": "10.1007/s00107-026-02534-x",
+  "keywords": [
+   "polylactic acid",
+   "cork bark",
+   "radiative cooling",
+   "thermal insulation",
+   "mid-infrared emissivity",
+   "honeycomb structure",
+   "compressive strength",
+   "energy absorption"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "The rapid growth of the low-altitude economy has imposed stringent demands on packaging materials for transporting temperature-sensitive goods, requiring the integrated performance of thermal insulation, impact resistance, lightweight design, and sustainability, which conventional packaging materials struggle to achieve. Herein, a sustainable biocomposite is developed using cork bark as the primary raw material, simply bonded with polylactic acid (PLA), and further surface-bleached to construct a radiative cooling layer. Benefiting from the intrinsic closed-cell honeycomb structure of cork, the composite exhibits a low thermal conductivity of 0.080 W/(m·K). The bleached surface achieves a high visible reflectance of 88.3% and a mid-infrared emissivity of 96.2%, enabling all-day radiative cooling and delivering an interior-exterior temperature difference of up to 17.1 ℃. Moreover, the composite demonstrates a compressive strength of 3.51 MPa (approximately ten times that of expanded polystyrene), together with a high energy-absorption efficiency of 82.3%, excellent mechanical resilience with only 2.95% residual deformation after 50 compression cycles, outstanding dimensional stability upon water absorption with a volumetric expansion of 2.91%, and strong functional expandability. Life cycle assessment and economic analysis further confirm its environmental and economic advantages. This work provides a facile and green strategy for advanced sustainable packaging in low-altitude applications.",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-17 21:50",
+  "url": "https://doi.org/10.1007/s00107-026-02534-x"
  }
 ]
