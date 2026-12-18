@@ -2,7 +2,13 @@ Nie S, Xia C, Wang J, 等. Continuously passive atmospheric water harvesting thr
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+Rady M, Alzahrani F J, Almatrafi E, 等. Climate-Dependent Radiative Cooling of Photovoltaic Modules: From Fundamental Cooling Limits to Energy-Yield Enhancement[J]. Thermo, 2026, 6(4): 101. DOI: 10.3390/thermo6040101.
+
+Jia Q, Zhou Z, Zheng X. Emerging Thermal and Moisture Management for Crop Microenvironment Regulation: Mechanisms, Materials, and Perspectives[J]. Agronomy, 2026, 16(24): 2548. DOI: 10.3390/agronomy16242548.
+
 Liu J, Yao F, Yi T, 等. Engineering a sustainable cork-PLA biocomposite with coupled thermal management and multifunctional protection for low-altitude packaging[J]. European Journal of Wood and Wood Products, 2026, 85(1): 2. DOI: 10.1007/s00107-026-02534-x.
+
+Zykov G L, Esman A K, Kuleshov V K, 等. Моделирование вертикальной тонкопленочной солнечной батареи с учетом суточных и сезонных климатических факторов для областных центров Беларуси[J]. ENERGETIKA. Proceedings of CIS higher education institutions and power engineering associations (Belarusian National Technical University), 2026, 69(6): 496-509. DOI: 10.21122/1029-7448-2026-69-6-496-509.
 
 Perrakis G, Pediaditis L, Mpoutzikas A, 等. Refractive-Index-Engineered Nano-Micro Mechanically Stable Bilayer for Enhanced Antireflection and Passive Radiative Cooling across Diverse Bandgap Photovoltaics[J]. Research Square, 2026. DOI: 10.21203/rs.3.rs-11927403/v1.
 
@@ -15,6 +21,8 @@ Chen Y, Liu L, Sun H, 等. Aerogel‐Functional‐Units Strategy Toward Super‐
 Huang X, Dai T, Chen H, 等. Passive daytime radiative cooling under simulated extraterrestrial conditions: From ideal limits to boundary-constrained performance[J]. Applied Physics Letters, 2026, 129(24): 242201. DOI: 10.1063/5.0350051.
 
 Yalduz H. Graded-index SiO2 micro-pyramid emitters for climate-adaptive daytime radiative cooling: full-wave FDTD analysis, nanoporous scattering limits and location-specific performance[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.25163036.
+
+Qin M, Jia K, Usman A, 等. Radiative cooling sponge coupled with latent heat storage for efficient sub-ambient cooling of vertical surfaces[J]. Energy storage materials, 2026, 94: 105733. DOI: 10.1016/j.ensm.2026.105733.
 
 Wang Y, Guo J, Xu L, 等. Macro-scale Janus radiative cooling louvers with asymmetric geometry for directional thermal regulation of photovoltaic facades[J]. Applied Thermal Engineering, 2026, 314: 134378. DOI: 10.1016/j.applthermaleng.2026.134378.
 
