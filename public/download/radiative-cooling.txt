@@ -1,10 +1,20 @@
+Hu Z, Zhao W, Tang Y, 等. Bioinspired Asymmetric Film for On-Demand Thermal Environmental Management[J]. Materials Horizons, 2027. DOI: 10.1039/d6mh02252a.
+
 Nie S, Xia C, Wang J, 等. Continuously passive atmospheric water harvesting through temporally decoupled solar energy storage and radiative cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta03903k.
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+Zhao X, Han Y, Ji Y, 等. A Tri‐Band Electrochromic and Mechanically Reconfigurable Smart Window for Visible–Near‐Infrared–Mid‐Infrared Regulation[J]. Advanced Functional Materials, 2026, : e80257. DOI: 10.1002/adfm.80257.
+
+Zhang W, Liu R T, Huang Y. Limits to the economic value of temperature-adaptive radiative roofs relative to high-performance static radiative cooling[J]. Energy Conversion and Management, 2026, 374: 122514. DOI: 10.1016/j.enconman.2026.122514.
+
+Zakrajsek T D. When AI makes learning easier: The potential and perils of efficiency in education[J]. Revista SISTEMAS, 2026, (181): 14-25. DOI: 10.29236/sistemas.n181a2.
+
 Rady M, Alzahrani F J, Almatrafi E, 等. Climate-Dependent Radiative Cooling of Photovoltaic Modules: From Fundamental Cooling Limits to Energy-Yield Enhancement[J]. Thermo, 2026, 6(4): 101. DOI: 10.3390/thermo6040101.
 
 Jia Q, Zhou Z, Zheng X. Emerging Thermal and Moisture Management for Crop Microenvironment Regulation: Mechanisms, Materials, and Perspectives[J]. Agronomy, 2026, 16(24): 2548. DOI: 10.3390/agronomy16242548.
+
+Banerjee K, Wu Z, Poloni E, 等. Scalable and low-cost SiO 2 -based composite coating for passive radiative cooling[J]. Journal of Materials Chemistry A, 2026, 14(75): 50404-50411. DOI: 10.1039/d6ta07720j.
 
 Liu J, Yao F, Yi T, 等. Engineering a sustainable cork-PLA biocomposite with coupled thermal management and multifunctional protection for low-altitude packaging[J]. European Journal of Wood and Wood Products, 2026, 85(1): 2. DOI: 10.1007/s00107-026-02534-x.
 
