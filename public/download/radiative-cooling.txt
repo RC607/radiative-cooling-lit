@@ -14,6 +14,8 @@ Rady M, Alzahrani F J, Almatrafi E, 等. Climate-Dependent Radiative Cooling of 
 
 Jia Q, Zhou Z, Zheng X. Emerging Thermal and Moisture Management for Crop Microenvironment Regulation: Mechanisms, Materials, and Perspectives[J]. Agronomy, 2026, 16(24): 2548. DOI: 10.3390/agronomy16242548.
 
+Deng L, Zhao Z, Zhou C, 等. Radiative cooling-solar chimney hybrid system for buoyancy-driven ventilation in underground spaces: A scaled experimental study[J]. Renewable Energy, 2026, 282: 126883. DOI: 10.1016/j.renene.2026.126883.
+
 Banerjee K, Wu Z, Poloni E, 等. Scalable and low-cost SiO 2 -based composite coating for passive radiative cooling[J]. Journal of Materials Chemistry A, 2026, 14(75): 50404-50411. DOI: 10.1039/d6ta07720j.
 
 Liu J, Yao F, Yi T, 等. Engineering a sustainable cork-PLA biocomposite with coupled thermal management and multifunctional protection for low-altitude packaging[J]. European Journal of Wood and Wood Products, 2026, 85(1): 2. DOI: 10.1007/s00107-026-02534-x.

@@ -37825,5 +37825,44 @@
   "source": "自动同步",
   "imported_at": "2026-12-19 20:55",
   "url": "https://doi.org/10.1039/d6ta07720j"
+ },
+ {
+  "id": "RC-N-1000",
+  "category": "white",
+  "sub": "special",
+  "title_zh": "Radiative cooling-solar chimney hybrid system for buoyancy-driven ventilation in underground spaces: A scaled experimental study",
+  "title_en": "Radiative cooling-solar chimney hybrid system for buoyancy-driven ventilation in underground spaces: A scaled experimental study",
+  "authors": [
+   "Lin Deng",
+   "Zizhen Zhao",
+   "Chen Zhou",
+   "Yu Gu",
+   "Hu Zhang",
+   "Xing Jin"
+  ],
+  "journal": "Renewable Energy",
+  "year": 2026,
+  "published": "2026-12-17",
+  "volume": "282",
+  "issue": "",
+  "pages": "126883",
+  "doi": "10.1016/j.renene.2026.126883",
+  "keywords": [
+   "passive ventilation",
+   "underground space",
+   "radiative cooling",
+   "solar chimney",
+   "buoyancy-driven ventilation",
+   "hybrid ventilation",
+   "thermal buoyancy",
+   "air velocity"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-20 21:09",
+  "url": "https://doi.org/10.1016/j.renene.2026.126883"
  }
 ]
