@@ -2,7 +2,11 @@ Hu Z, Zhao W, Tang Y, 等. Bioinspired Asymmetric Film for On-Demand Thermal Env
 
 Nie S, Xia C, Wang J, 等. Continuously passive atmospheric water harvesting through temporally decoupled solar energy storage and radiative cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta03903k.
 
+Hu Y, Zhang D, Wang D, 等. Hierarchical Photon Management Enables a Bifunctional Boron Nitride Nanoribbon Ceramic Aerogel for High-Temperature Thermal Protection and Sub-Ambient Radiative Cooling[J]. Nanoscale, 2027. DOI: 10.1039/d6nr04016k.
+
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
+
+Kürklü A, Esmaeili A, Bidoki S M, 等. Advanced cooling strategies for hyper-arid greenhouses: A critical review on thermal management in desert agriculture with a focus on Qatar[J]. Mediterranean Agricultural Sciences, 2026, 39. DOI: 10.29136/mediterranean.2005134.
 
 Zhao X, Han Y, Ji Y, 等. A Tri‐Band Electrochromic and Mechanically Reconfigurable Smart Window for Visible–Near‐Infrared–Mid‐Infrared Regulation[J]. Advanced Functional Materials, 2026, : e80257. DOI: 10.1002/adfm.80257.
 

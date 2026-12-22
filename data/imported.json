@@ -37864,5 +37864,77 @@
   "source": "自动同步",
   "imported_at": "2026-12-20 21:09",
   "url": "https://doi.org/10.1016/j.renene.2026.126883"
+ },
+ {
+  "id": "RC-N-1001",
+  "category": "white",
+  "sub": "inorganic",
+  "title_zh": "Hierarchical Photon Management Enables a Bifunctional Boron Nitride Nanoribbon Ceramic Aerogel for High-Temperature Thermal Protection and Sub-Ambient Radiative Cooling",
+  "title_en": "Hierarchical Photon Management Enables a Bifunctional Boron Nitride Nanoribbon Ceramic Aerogel for High-Temperature Thermal Protection and Sub-Ambient Radiative Cooling",
+  "authors": [
+   "Yigu Hu",
+   "Daoda Zhang",
+   "Dong Wang",
+   "Xiaoman Li",
+   "Weiping Wu",
+   "Fenghua Liu"
+  ],
+  "journal": "Nanoscale",
+  "year": 2027,
+  "published": "2027-01-01",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1039/d6nr04016k",
+  "keywords": [
+   "passive radiative cooling",
+   "sub-ambient cooling",
+   "boron nitride nanoribbons",
+   "ceramic aerogels"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Passive radiative cooling is renowned for its ability to achieve sub-ambient cooling by taking energy away through photon heat flow. However, designing and manufacturing radiative cooling materials in large quantities...",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-22 22:47",
+  "url": "https://doi.org/10.1039/d6nr04016k"
+ },
+ {
+  "id": "RC-N-1002",
+  "category": "white",
+  "sub": "hybrid",
+  "title_zh": "Advanced cooling strategies for hyper-arid greenhouses: A critical review on thermal management in desert agriculture with a focus on Qatar",
+  "title_en": "Advanced cooling strategies for hyper-arid greenhouses: A critical review on thermal management in desert agriculture with a focus on Qatar",
+  "authors": [
+   "Ahmet Kürklü",
+   "Amin Esmaeili",
+   "Seyed Mansour Bidoki",
+   "Ali Demir"
+  ],
+  "journal": "Mediterranean Agricultural Sciences",
+  "year": 2026,
+  "published": "2026-12-21",
+  "volume": "39",
+  "issue": "",
+  "pages": "",
+  "doi": "10.29136/mediterranean.2005134",
+  "keywords": [
+   "greenhouse cooling",
+   "hyper-arid regions",
+   "desert agriculture",
+   "thermal management",
+   "evaporative cooling",
+   "indirect evaporative cooling",
+   "fogging",
+   "natural ventilation"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Greenhouse production in hyper-arid regions, such as Qatar, faces critical challenges such as extreme ambient temperatures, intense solar radiation, and limited resources of freshwater, which necessitate effective thermal management to ensure sustainable food production. This critical review presents various conventional and advanced greenhouse cooling techniques, including evaporative cooling, fogging, natural ventilation, shading systems, indirect evaporative cooling, absorbtion/adsorption chillers, radiative cooling, and hybrid configurations, with the focus on their application in desert environments. This discussion evaluates these technologies on the basis of cooling efficiency, energy demand, operational feasibility, and suitability for hyper-arid conditions, going beyond traditional humidity-dependent design approaches. Some emergent technologies, including MOF-assisted systems, phase change materials, and smart reflective coatings, hold great promise; however, they are still in relatively early development stages, making practical deployment of these technologies quite challenging. This paper places an optimized cooling strategy as a core approach for agricultural resilience and reducing reliance on water-intensive methods for humidity control.",
+  "review": true,
+  "type": "综述",
+  "source": "自动同步",
+  "imported_at": "2026-12-22 22:47",
+  "url": "https://doi.org/10.29136/mediterranean.2005134"
  }
 ]
