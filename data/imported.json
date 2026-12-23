@@ -37936,5 +37936,79 @@
   "source": "自动同步",
   "imported_at": "2026-12-22 22:47",
   "url": "https://doi.org/10.29136/mediterranean.2005134"
+ },
+ {
+  "id": "RC-N-1003",
+  "category": "white",
+  "sub": "wearable",
+  "title_zh": "Radiative cooling fabrics for indoor environments by a porous nanocomposite treatment",
+  "title_en": "Radiative cooling fabrics for indoor environments by a porous nanocomposite treatment",
+  "authors": [
+   "Nazife Korkmaz Memiş",
+   "Sibel Kaplan"
+  ],
+  "journal": "International Journal of Clothing Science and Technology",
+  "year": 2026,
+  "published": "2026-12-23",
+  "volume": "",
+  "issue": "",
+  "pages": "1-17",
+  "doi": "10.1108/ijcst-07-2026-0176",
+  "keywords": [
+   "passive cooling",
+   "non-solvent induced phase separation",
+   "hierarchical porous structure",
+   "mid-infrared emissivity",
+   "knitted fabrics",
+   "polyester fabric",
+   "polypropylene fabric",
+   "bamboo fabric"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Purpose Radiative cooling is crucial for personal thermal management in indoor environments without direct sunlight, such as working or sports areas. Designed passive cooling fabrics offer the advantage of maintaining basic wearability functions while having the potential to support lower cooling demand in indoor environments. This paper aims to examine such fabrics. Design/methodology/approach Knitted fabrics produced from commonly used synthetic fibers and bamboo were treated with a PVDF-ZnO nanocomposite at two polymer loading rates by a non-solvent-induced phase separation method, forming a hierarchically porous structure on the fabric surface. The morphologies and chemical structures of the fabrics were evaluated using scanning electron microscopy (SEM) and Fourier-transform infrared spectroscopy (FT-IR), respectively. The passive cooling performances were evaluated at micro and macro levels using a sphere-integrated FT-IR (emissivity) test and a designed hotplate system combined with outdoor cloudy weather tests, respectively. Findings The results showed that treated modified polyester and polypropylene fabrics exhibited higher mid-infrared emissivity, reaching 94 and 92%, respectively. The maximum indoor and outdoor cloudy weather passive cooling performances were obtained for polyester (1.36 °C) and bamboo (4.7 °C) fabrics in turn. These findings demonstrate the potential for thermal management through tuning the optical properties of the knitted fabrics by finishing treatments with lower polymer amounts. Originality/value The passive cooling performance of fabrics …",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-23 22:37",
+  "url": "https://doi.org/10.1108/ijcst-07-2026-0176"
+ },
+ {
+  "id": "RC-N-1004",
+  "category": "transparent",
+  "sub": "smart-window",
+  "title_zh": "Energy savings of applying a new radiative cooling-integrated smart window with a glazed unit filled with hydrogel in office buildings",
+  "title_en": "Energy savings of applying a new radiative cooling-integrated smart window with a glazed unit filled with hydrogel in office buildings",
+  "authors": [
+   "Yichi Zhang",
+   "Siying Jiao",
+   "Xinlong Tai",
+   "Qingchuang Zou",
+   "Xiaolei Yuan",
+   "Kai Zhang"
+  ],
+  "journal": "Indoor and Built Environment",
+  "year": 2026,
+  "published": "2026-12-22",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "doi": "10.1177/1420326x261519627",
+  "keywords": [
+   "smart windows",
+   "radiative cooling",
+   "hydrogels",
+   "poly(N-isopropylacrylamide)",
+   "polyvinylidene fluoride",
+   "solar heat gain",
+   "office buildings",
+   "building energy consumption"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "Windows play a pivotal role in determining building energy consumption by regulating the amount of solar thermal radiation and facilitating heat exchange with the outdoor environment. The emergence of smart windows has provided a feasible way to reduce solar heat gain through windows by reducing the transmittance of solar and infrared bands, thereby representing an important technological approach to lowering building energy demand. The present study proposed a new radiative cooling-integrated smart window with a glazed unit filled with hydrogel by integrating a modified poly(N-isopropylacrylamide) hydrogel with a polyvinylidene fluoride radiative cooling layer (RCH PP smart window). To determine the energy savings potential of the proposed RCH PP smart window, a typical office building was modeled via EnergyPlus based on an experimentally validated configuration of the RCH PP smart window. The results showed that the RCH PP smart window is capable of effectively suppressing solar heat gain in climatic zones dominated by cooling while also exhibiting favorable radiative cooling effects. Compared with that of conventional double-glazed (CDG) windows, the annual energy consumption can be reduced by 22.4–59.0 MJ/m 2 when RCH PP smart windows are applied in cities with a prolonged cooling demand. This study not only provides a novel RCH PP smart window by integrating temperature-responsive solar modulation and passive radiative cooling in a single glazed unit, thereby enabling synergistic thermal regulation without external energy input but also demonstrates the climate adaptab…",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-23 22:37",
+  "url": "https://doi.org/10.1177/1420326x261519627"
  }
 ]
