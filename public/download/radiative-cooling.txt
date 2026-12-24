@@ -6,11 +6,17 @@ Hu Y, Zhang D, Wang D, 等. Hierarchical Photon Management Enables a Bifunctiona
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+Luo Y, Huang B, Yang Z, 等. Core-sheath structured fibrous membranes with phase-change thermal management and UV-aging stability for efficient radiative cooling[J]. Solar Energy Materials and Solar Cells, 2026, 312: 114927. DOI: 10.1016/j.solmat.2026.114927.
+
 Memiş N K, Kaplan S. Radiative cooling fabrics for indoor environments by a porous nanocomposite treatment[J]. International Journal of Clothing Science and Technology, 2026, : 1-17. DOI: 10.1108/ijcst-07-2026-0176.
 
 Zhang Y, Jiao S, Tai X, 等. Energy savings of applying a new radiative cooling-integrated smart window with a glazed unit filled with hydrogel in office buildings[J]. Indoor and Built Environment, 2026. DOI: 10.1177/1420326x261519627.
 
 Kürklü A, Esmaeili A, Bidoki S M, 等. Advanced cooling strategies for hyper-arid greenhouses: A critical review on thermal management in desert agriculture with a focus on Qatar[J]. Mediterranean Agricultural Sciences, 2026, 39. DOI: 10.29136/mediterranean.2005134.
+
+Xu C, Sun S, Yang W, 等. Interior-wall reinforcement in hollow SiO₂@ZrO₂ fibers for thermal insulation and passive daytime radiative cooling[J]. Journal of Alloys and Compounds, 2026, 1090: 193280. DOI: 10.1016/j.jallcom.2026.193280.
+
+Taylor A R, Koskinen T T, Huang C, 等. Molecular escape from sub-Neptune atmospheres constrained by JWST and He I 10830 A[J]. arXiv, 2026. DOI: 10.48550/arxiv.2612.35886.
 
 Zhao X, Han Y, Ji Y, 等. A Tri‐Band Electrochromic and Mechanically Reconfigurable Smart Window for Visible–Near‐Infrared–Mid‐Infrared Regulation[J]. Advanced Functional Materials, 2026, : e80257. DOI: 10.1002/adfm.80257.
 
