@@ -6,7 +6,23 @@ Hu Y, Zhang D, Wang D, 等. Hierarchical Photon Management Enables a Bifunctiona
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+Li C, Wang F, Sun X, 等. A light-conversion radiative cooling photosynthetically active film: Solving greenhouse heat stress under the trend of “global warming”[J]. Applied Energy, 2026, 431: 129648. DOI: 10.1016/j.apenergy.2026.129648.
+
+Islam M T. Does sweat switch off radiative cooling fabrics? An optical model of solar reflectance, mid-infrared emissivity and transmittance in wet fibrous textiles[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.25606562.
+
+Feng M, Zhai W, Cai H, 等. Engineering Micro/Nanoarchitectures for Polymer-Based Radiative Cooling Materials: From Spectral Manipulation to Thermal Management Applications[J]. ACS Applied Polymer Materials, 2026. DOI: 10.1021/acsapm.6c03676.
+
+Dong C, Ren Z Z, Jia G R, 等. Non-metallic metasurface transparent radiative cooler: Synergistic design of high visible transmittance and atmospheric-window emissivity[J]. Solar Energy Materials and Solar Cells, 2026, 313: 114911. DOI: 10.1016/j.solmat.2026.114911.
+
+Tsuruta O. Project Stratosphere Whale: Perovskite-Clad High-Latitude Airships with 1-Atm Sealed GPU Pods and Two-Phase Loop Heat Pipes for Zero-Emission LLM Training[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.25600733.
+
+Liang Y, Chen C, Lai K, 等. A Hierarchically Porous Architecture Enables Integrated Passive Radiative Cooling and Sustained Nitrogen Delivery[J]. ACS Applied Materials & Interfaces, 2026. DOI: 10.1021/acsami.6c19935.
+
 Luo Y, Huang B, Yang Z, 等. Core-sheath structured fibrous membranes with phase-change thermal management and UV-aging stability for efficient radiative cooling[J]. Solar Energy Materials and Solar Cells, 2026, 312: 114927. DOI: 10.1016/j.solmat.2026.114927.
+
+Kumi‐Barimah E, Atkin R, Atkin H, 等. Evaluation of high-performance solar-reflectance and MIR emissive composite paint film for passive radiative cooling and thermal management applications[J]. Results in Surfaces and Interfaces, 2026, 26: 101104. DOI: 10.1016/j.rsurfi.2026.101104.
+
+Lu Y, Liang J, Yao L, 等. Nano-needle-decorated CaCO₃ nanofibers prepared by solution evaporation for radiative cooling[J]. Materials Today Communications, 2026, 58: 117014. DOI: 10.1016/j.mtcomm.2026.117014.
 
 Memiş N K, Kaplan S. Radiative cooling fabrics for indoor environments by a porous nanocomposite treatment[J]. International Journal of Clothing Science and Technology, 2026, : 1-17. DOI: 10.1108/ijcst-07-2026-0176.
 
