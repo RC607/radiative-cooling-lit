@@ -38434,5 +38434,44 @@
   "source": "自动同步",
   "imported_at": "2026-12-25 22:31",
   "url": "https://doi.org/10.1021/acsami.6c19935"
+ },
+ {
+  "id": "RC-N-1016",
+  "category": "transparent",
+  "sub": "film",
+  "title_zh": "Highly transparent and durable GQD-modified PMMA/PVDF films for passive radiative cooling",
+  "title_en": "Highly transparent and durable GQD-modified PMMA/PVDF films for passive radiative cooling",
+  "authors": [
+   "Xingwei Huang",
+   "Weiwei Hu",
+   "Guiguang Qi",
+   "Yulong Qiao",
+   "Xiaobo Chen",
+   "Xinyu Tan"
+  ],
+  "journal": "Solar Energy Materials and Solar Cells",
+  "year": 2026,
+  "published": "2026-12-25",
+  "volume": "313",
+  "issue": "",
+  "pages": "114926",
+  "doi": "10.1016/j.solmat.2026.114926",
+  "keywords": [
+   "passive radiative cooling",
+   "graphene quantum dots",
+   "transparent polymer films",
+   "mid-infrared emission",
+   "solar heat gain",
+   "visible transmittance",
+   "photovoltaic panel cooling",
+   "outdoor durability"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-26 21:27",
+  "url": "https://doi.org/10.1016/j.solmat.2026.114926"
  }
 ]
