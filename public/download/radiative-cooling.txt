@@ -6,6 +6,8 @@ Hu Y, Zhang D, Wang D, 等. Hierarchical Photon Management Enables a Bifunctiona
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+Deng B, Tao Y, Guo Q, 等. Multifunctional core-sheath PVDF-HFP/SiO₂@Cotton composite yarn for radiative cooling[J]. Industrial Crops and Products, 2026, 255: 125083. DOI: 10.1016/j.indcrop.2026.125083.
+
 Huang X, Hu W, Qi G, 等. Highly transparent and durable GQD-modified PMMA/PVDF films for passive radiative cooling[J]. Solar Energy Materials and Solar Cells, 2026, 313: 114926. DOI: 10.1016/j.solmat.2026.114926.
 
 Li C, Wang F, Sun X, 等. A light-conversion radiative cooling photosynthetically active film: Solving greenhouse heat stress under the trend of “global warming”[J]. Applied Energy, 2026, 431: 129648. DOI: 10.1016/j.apenergy.2026.129648.

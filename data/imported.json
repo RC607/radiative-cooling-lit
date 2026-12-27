@@ -38473,5 +38473,45 @@
   "source": "自动同步",
   "imported_at": "2026-12-26 21:27",
   "url": "https://doi.org/10.1016/j.solmat.2026.114926"
+ },
+ {
+  "id": "RC-N-1017",
+  "category": "white",
+  "sub": "wearable",
+  "title_zh": "Multifunctional core-sheath PVDF-HFP/SiO₂@Cotton composite yarn for radiative cooling",
+  "title_en": "Multifunctional core-sheath PVDF-HFP/SiO₂@Cotton composite yarn for radiative cooling",
+  "authors": [
+   "Bijian Deng",
+   "Yanan Tao",
+   "Qingfeng Guo",
+   "Jianhua Ran",
+   "Guangming Cai",
+   "Xin Wang",
+   "Deshan Cheng"
+  ],
+  "journal": "Industrial Crops and Products",
+  "year": 2026,
+  "published": "2026-12-26",
+  "volume": "255",
+  "issue": "",
+  "pages": "125083",
+  "doi": "10.1016/j.indcrop.2026.125083",
+  "keywords": [
+   "cotton fabric",
+   "solution blow spinning",
+   "UV protection factor",
+   "wash durability",
+   "solar reflectance",
+   "atmospheric window emissivity",
+   "oil-water separation",
+   "building cooling energy consumption"
+  ],
+  "abstract_zh": "（网络收录文献，暂未整理中文简介；英文原文摘要见下方。）",
+  "abstract_en": "To address the issues of wear comfort and poor washing stability of passive radiative cooling textiles, a multifunctional core-sheath PHS5@cotton composite yarn was developed via conjugate solution blow spinning, with cotton yarn as core and poly(vinylidene fluoride-co-hexafluoropropylene) (PVDF-HFP)/SiO 2 composite nanofibers as functional sheath. The woven textile exhibited outstanding mechanical properties and air permeability (112.45 mm/s). Moreover, it achieved an ultraviolet protection factor (UPF) of 146.5, which remained as high as 100.1 after 50 laboratory washing cycles washes. The textile also achieved 83.2% solar reflectance and 95.6% atmospheric window emissivity, with a theoretical radiative cooling power of 28.63 W/m². Under simulated solar irradiation of 1500 W·m −2 , the simulated skin temperature beneath the PHS5@cotton fabric was 7 °C lower than that beneath cotton fabric and 25 °C lower than that of uncovered simulated skin. During actual outdoor testing, the average surface temperature of the PHS5@cotton fabric was 5.1 °C lower than that of pure cotton fabric, demonstrating effective cooling performance under real-world conditions. Furthermore, its cooling performance was largely retained after 50 laboratory washing cycles, indicating favorable washing durability. Furthermore, the textile demonstrated multiple functions of hydrophobic self-cleaning and high-efficiency oil-water separation capabilities with excellent cycling stability. EnergyPlus simulations indicated that the fabric could significantly reduce annual building cooling energy consumption i…",
+  "review": false,
+  "type": "研究型论文",
+  "source": "自动同步",
+  "imported_at": "2026-12-27 21:55",
+  "url": "https://doi.org/10.1016/j.indcrop.2026.125083"
  }
 ]
