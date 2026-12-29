@@ -6,6 +6,12 @@ Hu Y, Zhang D, Wang D, 等. Hierarchical Photon Management Enables a Bifunctiona
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+Zhao Y H, Peng R, Hu Z, 等. A Sustainable and Antibacterial Radiative Cooling Material From Biomass[J]. Small Structures, 2026, 8(1): e70669. DOI: 10.1002/sstr.70669.
+
+Chai Y, Zhan R, Chen Z, 等. Multifunctional cementitious coating with coupled passive radiative cooling and thermal insulation for building energy saving[J]. Construction and Building Materials, 2026, 554: 149402. DOI: 10.1016/j.conbuildmat.2026.149402.
+
+Yan J, Li P, Lu Z, 等. Transparent radiative cooling for photovoltaic glazing: Optical and energy trade-offs for multifunctional material integration[J]. Renewable Energy, 2026, 283: 126923. DOI: 10.1016/j.renene.2026.126923.
+
 Deng B, Tao Y, Guo Q, 等. Multifunctional core-sheath PVDF-HFP/SiO₂@Cotton composite yarn for radiative cooling[J]. Industrial Crops and Products, 2026, 255: 125083. DOI: 10.1016/j.indcrop.2026.125083.
 
 Huang X, Hu W, Qi G, 等. Highly transparent and durable GQD-modified PMMA/PVDF films for passive radiative cooling[J]. Solar Energy Materials and Solar Cells, 2026, 313: 114926. DOI: 10.1016/j.solmat.2026.114926.
@@ -53,6 +59,8 @@ Deng L, Zhao Z, Zhou C, 等. Radiative cooling-solar chimney hybrid system for b
 Banerjee K, Wu Z, Poloni E, 等. Scalable and low-cost SiO 2 -based composite coating for passive radiative cooling[J]. Journal of Materials Chemistry A, 2026, 14(75): 50404-50411. DOI: 10.1039/d6ta07720j.
 
 Liu J, Yao F, Yi T, 等. Engineering a sustainable cork-PLA biocomposite with coupled thermal management and multifunctional protection for low-altitude packaging[J]. European Journal of Wood and Wood Products, 2026, 85(1): 2. DOI: 10.1007/s00107-026-02534-x.
+
+Abbas Q, Ali H M. Radiative cooling for sustainable energy and climate resilience: Materials, modelling, and system integration[J]. Energy Conversion and Management: X, 2026, 33: 102545. DOI: 10.1016/j.ecmx.2026.102545.
 
 Zykov G L, Esman A K, Kuleshov V K, 等. Моделирование вертикальной тонкопленочной солнечной батареи с учетом суточных и сезонных климатических факторов для областных центров Беларуси[J]. ENERGETIKA. Proceedings of CIS higher education institutions and power engineering associations (Belarusian National Technical University), 2026, 69(6): 496-509. DOI: 10.21122/1029-7448-2026-69-6-496-509.
 
