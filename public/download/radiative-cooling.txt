@@ -6,6 +6,8 @@ Hu Y, Zhang D, Wang D, 等. Hierarchical Photon Management Enables a Bifunctiona
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+Bai Y, Gu Y, Han W, 等. Data‐Guided Janus Composite Films for Integrated Radiative Cooling and Electrothermal Heating in Personal Thermal Management[J]. Small, 2026, : e77413. DOI: 10.1002/smll.77413.
+
 Zhao Y H, Peng R, Hu Z, 等. A Sustainable and Antibacterial Radiative Cooling Material From Biomass[J]. Small Structures, 2026, 8(1): e70669. DOI: 10.1002/sstr.70669.
 
 Chai Y, Zhan R, Chen Z, 等. Multifunctional cementitious coating with coupled passive radiative cooling and thermal insulation for building energy saving[J]. Construction and Building Materials, 2026, 554: 149402. DOI: 10.1016/j.conbuildmat.2026.149402.
@@ -15,6 +17,8 @@ Yan J, Li P, Lu Z, 等. Transparent radiative cooling for photovoltaic glazing: 
 Deng B, Tao Y, Guo Q, 等. Multifunctional core-sheath PVDF-HFP/SiO₂@Cotton composite yarn for radiative cooling[J]. Industrial Crops and Products, 2026, 255: 125083. DOI: 10.1016/j.indcrop.2026.125083.
 
 Huang X, Hu W, Qi G, 等. Highly transparent and durable GQD-modified PMMA/PVDF films for passive radiative cooling[J]. Solar Energy Materials and Solar Cells, 2026, 313: 114926. DOI: 10.1016/j.solmat.2026.114926.
+
+Liu Z, Li F, Wu P, 等. Titanium gypsum-derived CaSO4 whisker aerogel with multiscale photon management for passive daytime radiative cooling[J]. Applied Surface Science, 2026, 762: 169378. DOI: 10.1016/j.apsusc.2026.169378.
 
 Li C, Wang F, Sun X, 等. A light-conversion radiative cooling photosynthetically active film: Solving greenhouse heat stress under the trend of “global warming”[J]. Applied Energy, 2026, 431: 129648. DOI: 10.1016/j.apenergy.2026.129648.
 
@@ -26,6 +30,8 @@ Dong C, Ren Z Z, Jia G R, 等. Non-metallic metasurface transparent radiative co
 
 Tsuruta O. Project Stratosphere Whale: Perovskite-Clad High-Latitude Airships with 1-Atm Sealed GPU Pods and Two-Phase Loop Heat Pipes for Zero-Emission LLM Training[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.25600733.
 
+Muniandy J M, Alias N E, Harmay N S M, 等. SPATIOTEMPORAL DYNAMICS OF COMPOUND HEAT AND HUMIDITY IN PENINSULAR MALAYSIA (2021–2025)[J]. Malaysian Journal of Civil Engineering, 2026, 38(3): 173-177. DOI: 10.11113/mjce.v38.26508.
+
 Liang Y, Chen C, Lai K, 等. A Hierarchically Porous Architecture Enables Integrated Passive Radiative Cooling and Sustained Nitrogen Delivery[J]. ACS Applied Materials & Interfaces, 2026. DOI: 10.1021/acsami.6c19935.
 
 Luo Y, Huang B, Yang Z, 等. Core-sheath structured fibrous membranes with phase-change thermal management and UV-aging stability for efficient radiative cooling[J]. Solar Energy Materials and Solar Cells, 2026, 312: 114927. DOI: 10.1016/j.solmat.2026.114927.
@@ -35,6 +41,8 @@ Kumi‐Barimah E, Atkin R, Atkin H, 等. Evaluation of high-performance solar-re
 Lu Y, Liang J, Yao L, 等. Nano-needle-decorated CaCO₃ nanofibers prepared by solution evaporation for radiative cooling[J]. Materials Today Communications, 2026, 58: 117014. DOI: 10.1016/j.mtcomm.2026.117014.
 
 Memiş N K, Kaplan S. Radiative cooling fabrics for indoor environments by a porous nanocomposite treatment[J]. International Journal of Clothing Science and Technology, 2026, : 1-17. DOI: 10.1108/ijcst-07-2026-0176.
+
+He J, Wan R, Xu W, 等. Scalable radiative cooling textile woven with high-strength skin-core porous fibers[J]. Chemical Engineering Journal, 2026, 552: 185756. DOI: 10.1016/j.cej.2026.185756.
 
 Zhang Y, Jiao S, Tai X, 等. Energy savings of applying a new radiative cooling-integrated smart window with a glazed unit filled with hydrogel in office buildings[J]. Indoor and Built Environment, 2026. DOI: 10.1177/1420326x261519627.
 
