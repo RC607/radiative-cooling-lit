@@ -6,7 +6,13 @@ Hu Y, Zhang D, Wang D, 等. Hierarchical Photon Management Enables a Bifunctiona
 
 Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coatings for Durable Daytime Passive Radiative Cooling[J]. Journal of Materials Chemistry A, 2027. DOI: 10.1039/d6ta09303e.
 
+You H, Do K H, Kim C, 等. Analysis of Heat Ingress and Boil-Off Gas Reduction by Radiative Cooling Coatings on the Outer Shells of Liquid Hydrogen Storage Tanks and Booster Pump Cans[J]. 대한환경공학회지, 2026, 48(12): 600-611. DOI: 10.4491/ksee.2026.48.12.600.
+
+Geng Y, Li T, Fan G, 等. Thermopower amplification in thermogalvanic cells via radiative cooling-mediated photothermal conversion[J]. npj Flexible Electronics, 2026, : 191. DOI: 10.1038/s41528-026-00646-1.
+
 Bai Y, Gu Y, Han W, 等. Data‐Guided Janus Composite Films for Integrated Radiative Cooling and Electrothermal Heating in Personal Thermal Management[J]. Small, 2026, : e77413. DOI: 10.1002/smll.77413.
+
+Wang T X, Xue C, Guo X J, 等. Fabrication of wear-resistant flexible superhydrophobic composite films for sustained radiative cooling[J]. Surfaces and Interfaces, 2026, 107: 111772. DOI: 10.1016/j.surfin.2026.111772.
 
 Zhao Y H, Peng R, Hu Z, 等. A Sustainable and Antibacterial Radiative Cooling Material From Biomass[J]. Small Structures, 2026, 8(1): e70669. DOI: 10.1002/sstr.70669.
 
