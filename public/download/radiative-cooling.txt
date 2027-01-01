@@ -8,6 +8,12 @@ Chang A J, Sun J J, Xu R, 等. Self-Healing Superhydrophobic Nanocomposite Coati
 
 You H, Do K H, Kim C, 等. Analysis of Heat Ingress and Boil-Off Gas Reduction by Radiative Cooling Coatings on the Outer Shells of Liquid Hydrogen Storage Tanks and Booster Pump Cans[J]. 대한환경공학회지, 2026, 48(12): 600-611. DOI: 10.4491/ksee.2026.48.12.600.
 
+Ouellette C. D3d-RADIATIVE CHANNEL Stereoelectronic Waveguide & Passive Thermal Evacuation Protocol Building on Sub-Ambient Radiative Sky Cooling, Stereoelectronic Hyperconjugation, and Topological SSH Photonic– Phononic Bandgaps Object: Nonlinear Stereoelectronic Molecular Gate (Cyclopentane State-Off to Centrosymmetric D3d Chair Cyclohexane State-On at 4.89 eV / 253.7 nm and 24.0 THz) with Passive Circuit-Breaker Exponential Relaxation, Orthogonal OAM Photon–TO Phonon Separation (340 GHz), and Sub-Ambient Deep-Space Radiative Heat Rejection at 11,896.5 nm (3 K Sink) Passive Radiative Cooling & Mid-Infrared Photonics (8–13 µm Atmospheric Window) · Stereoelectronic Switching & Conformational Molecular Photonics · Topological Phononics & Zero-Dissipation Thermal Management[J]. Zenodo (CERN European Organization for Nuclear Research), 2026. DOI: 10.5281/zenodo.25835161.
+
+Hu Y, Guo T, Zhang J, 等. Life cycle carbon assessment integrating dynamic HVAC energy simulation for buildings with cement-based radiative cooling panels[J]. Structures, 2026, 95: 113936. DOI: 10.1016/j.istruc.2026.113936.
+
+Meng W, Xie F, Mu T, 等. Skyward-routing radiative cooler for urban heat mitigation[J]. arXiv, 2026. DOI: 10.48550/arxiv.2612.48487.
+
 Geng Y, Li T, Fan G, 等. Thermopower amplification in thermogalvanic cells via radiative cooling-mediated photothermal conversion[J]. npj Flexible Electronics, 2026, : 191. DOI: 10.1038/s41528-026-00646-1.
 
 Bai Y, Gu Y, Han W, 等. Data‐Guided Janus Composite Films for Integrated Radiative Cooling and Electrothermal Heating in Personal Thermal Management[J]. Small, 2026, : e77413. DOI: 10.1002/smll.77413.
